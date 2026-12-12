@@ -4,8 +4,10 @@
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL-CC2927?logo=microsoftsqlserver&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-Dashboard-E97627?logo=tableau&logoColor=white)
-
+https://colab.research.google.com/drive/1JkRZT-u9N80PgQKRCnjzV_KBvNpt3p0w?usp=sharing
 An end-to-end data analysis project on **23,603 sales order lines (May 2011 – May 2014)** — from a raw Excel file to a cleaned dataset, a normalized SQL Server database, and interactive dashboards in Power BI and Tableau.
+https://colab.research.google.com/drive/1JkRZT-u9N80PgQKRCnjzV_KBvNpt3p0w?usp=sharing
+https://drive.google.com/file/d/19NCg1_Y_SJyO4U7P1qsDIklfD6--m35F/view?usp=sharing
 
 > Capstone project — Digital Egypt Pioneers Initiative · Track: Data Analysis
 
